@@ -1,0 +1,12 @@
+.window {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.body {
+  font-size: 1rem;      /* larger than 98.css's default so it's readable */
+  line-height: 1.5;
+  padding: 1rem;
+}
