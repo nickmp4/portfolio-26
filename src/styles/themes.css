@@ -1,0 +1,16 @@
+:root {
+  --surface: #c0c0c0;          
+  --desktop: #008080;          
+
+  --bevel-highlight: #ffffff;
+  --bevel-light: #dfdfdf;
+  --bevel-shadow: #808080;
+  --bevel-dark: #0a0a0a;
+
+  --title-start: #000080;
+  --title-end: #1084d0;
+  --title-text: #ffffff;
+
+  --text: #000000;
+  --link: #0000ff;
+}

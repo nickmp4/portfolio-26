@@ -1,0 +1,50 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--desktop);
+  color: var(--text);
+}
+
+a { color: var(--link); }
+
+.window {
+  background: var(--surface);
+  box-shadow:
+    inset -1px -1px var(--bevel-dark),
+    inset 1px 1px var(--bevel-light),
+    inset -2px -2px var(--bevel-shadow),
+    inset 2px 2px var(--bevel-highlight);
+}
+
+.title-bar {
+  background: linear-gradient(90deg, var(--title-start), var(--title-end));
+}
+.title-bar-text {
+  color: var(--title-text);
+}
+
+button {
+  background: var(--surface);
+  box-shadow:
+    inset -1px -1px var(--bevel-dark),
+    inset 1px 1px var(--bevel-highlight),
+    inset -2px -2px var(--bevel-shadow),
+    inset 2px 2px var(--bevel-light);
+}
+button:not(:disabled):active {
+  box-shadow:
+    inset -1px -1px var(--bevel-highlight),
+    inset 1px 1px var(--bevel-dark),
+    inset -2px -2px var(--bevel-light),
+    inset 2px 2px var(--bevel-shadow);
+}
+
+main {
+  padding: 2rem 1rem 4rem; 
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

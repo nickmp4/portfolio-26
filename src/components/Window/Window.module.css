@@ -5,8 +5,16 @@
   scroll-margin-top: 1rem;
 }
 
+.title {
+  margin: 0;   
+  margin-left: 1rem;       
+  line-height: inherit;
+}
+
+
 .body {
-  font-size: 1rem;      /* larger than 98.css's default so it's readable */
+  font-size: 1rem; 
   line-height: 1.5;
   padding: 1rem;
+  color: inherit;
 }
