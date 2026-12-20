@@ -1,16 +1,16 @@
 import Window from "../components/Window/Window";
+import CardGrid from "../components/CardGrid/CardGrid";
+import ProjectCard from "../components/ProjectCard/ProjectCard";
 import { projects } from "../sections/Projects";
 
 export default function Projects() {
     return (
         <Window id="projects" title="Projects.exe">
-            {projects.map((p) => (
-                <article key={p.title}>
-                    <h3>{p.title}</h3>
-                    <p>{p.description}</p>
-                    <p><strong>Tech:</strong> {p.tech.join(", ")}</p>
-                </article>
-            ))}
+            <CardGrid>
+                {projects.map((project) => (
+                    <ProjectCard key={project.title} {...project}/>
+                ))}
+            </CardGrid>
         </Window>
     );
 }
