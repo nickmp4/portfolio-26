@@ -1,5 +1,7 @@
 import type { Project } from "../";
 import placeholder_image from "../assets/placeholder_image.png";
+import aotw_image from "../assets/aotw.webp";
+import coffeeshop from "../assets/coffeeshoplocator.webp"
 
 export const projects: Project[] = [
   {
@@ -11,17 +13,17 @@ export const projects: Project[] = [
     liveURL: "https://nickmp4.dev",
   },
   {
-    title: "Texas A&M Coffeeshop Locator",
-    description: "A website leveraging OpenStreetMap to connect A&M students with their next cup of coffee",
-    tech: ["HTML", "JavaScript", "OpenStreetMapAPI", "CSS"],
-    image: placeholder_image,
-    repoURL: "https://github.com/nickmp4/tamu-coffee-shop-locator",
-  },
-  {
     title: "Texas A&M Album of The Week Overhaul",
     description: "Overhauled a significant chunk of the frontend to optimize for a wide variety of devices used by students",
     tech: ["React", "JavaScript", "HTML"],
-    image: placeholder_image,
+    image: aotw_image,
     liveURL: "https://tamuaotw.com/",
+  },
+  {
+    title: "Texas A&M Coffeeshop Locator",
+    description: "A website leveraging OpenStreetMap to connect A&M students with their next cup of coffee",
+    tech: ["HTML", "JavaScript", "OpenStreetMapAPI", "CSS"],
+    image: coffeeshop,
+    repoURL: "https://github.com/nickmp4/tamu-coffee-shop-locator",
   },
 ];
