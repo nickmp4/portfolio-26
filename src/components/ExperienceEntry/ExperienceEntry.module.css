@@ -1,0 +1,64 @@
+.entry {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  background: var(--surface);
+  box-shadow:
+    inset -1px -1px var(--bevel-highlight),
+    inset 1px 1px var(--bevel-shadow),
+    inset -2px -2px var(--bevel-light),
+    inset 2px 2px var(--bevel-dark);
+}
+
+.header {
+  margin-bottom: 1rem;
+}
+
+.company {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 0.25rem;
+}
+
+.dates {
+  font-size: 17px;
+  color: #444;
+  margin: 0;
+}
+
+.highlights {
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: square;  
+}
+
+.highlights li {
+  margin-bottom: 0.5rem;
+}
+
+.highlights li:last-child {
+    margin-bottom: 0;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 1rem 0 0;        
+  padding: 0;
+  list-style: none;
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 22px; 
+}
+
+.chip {
+  padding: 3px 10px;
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 22px; 
+  background: var(--surface);
+  /* small raised bevel */
+  box-shadow:
+    inset -1px -1px var(--bevel-dark),
+    inset 1px 1px var(--bevel-highlight),
+    inset -2px -2px var(--bevel-shadow);
+}
