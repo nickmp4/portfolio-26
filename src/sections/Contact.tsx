@@ -6,10 +6,13 @@ import styles from "./Contact.module.css";
 export default function About() {
   return (
     <Desktop id="contact" image={aboutBg} labelledBy="contact-heading">
-      <h2 id="contact-heading" className={styles.heading}>Contact Me</h2>
-      <Window id="contact-window" title="contact.txt" headingLevel="h3" className={styles.window}>
-        <p>blah blah</p>
-      </Window>
+      <div className={styles.contact}>
+        <h2 id="contact-heading" className={styles.heading}>Contact Me</h2>
+        <Window id="contact-window" title="contact.txt" headingLevel="h3" className={styles.window}>
+          <p>blah blah</p>
+        </Window>
+      </div>
+      
     </Desktop>
   );
 }

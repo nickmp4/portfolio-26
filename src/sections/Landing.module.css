@@ -8,18 +8,18 @@
 
 .hook {
   font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
-  font-size: 88px;                
+  font-size: 99px;                
   line-height: 1.1;
   -webkit-font-smoothing: none;
   margin: 0 0 1.5rem;
-  text-shadow: 4px 4px 0 #000;
+  text-shadow: 8px 8px 0 #000;
 }
 
 .tagline {
   font-family: Verdana, Tahoma, sans-serif;
   font-size: 26px;
   line-height: 1.45;
-  max-width: 32ch;
+  max-width: 38ch;
   margin: 0 0 2.5rem;
   text-shadow: 2px 2px 0 #000;
 }
