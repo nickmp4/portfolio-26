@@ -24,7 +24,7 @@ a { color: var(--link); }
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  max-width: 900px;
+  max-width: 1300px;
   margin: 0 auto;
   padding: 3rem 1rem;
 }
