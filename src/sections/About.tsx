@@ -1,7 +1,7 @@
 import Desktop from "../components/Desktop/Desktop";
 import Window from "../components/Window/Window";
 import aboutBg from "../assets/about-bg.png";
-import styles from "./Contact.module.css";
+import styles from "./About.module.css";
 
 export default function About() {
   return (
