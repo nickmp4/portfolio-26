@@ -1,0 +1,12 @@
+.heading {
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 33px;
+  -webkit-font-smoothing: none;
+  margin: 0 0 1.5rem;
+  text-shadow: 3px 3px 0 #000;
+}
+
+.window {
+  max-width: 560px;
+  color: var(--text);   
+}

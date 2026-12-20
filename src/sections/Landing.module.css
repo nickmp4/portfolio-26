@@ -1,0 +1,32 @@
+.hook {
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 44px;               /* 4 × 11px, stays sharp */
+  -webkit-font-smoothing: none;
+  margin: 0 0 1rem;
+  text-shadow: 3px 3px 0 #000;   /* hard shadow = retro, and readable */
+}
+
+.tagline {
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 40ch;
+  margin: 0 0 2rem;
+  text-shadow: 1px 1px 0 #000;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.cta {
+  font-size: 22px;               /* 2 × 11px */
+  min-height: 44px;
+  padding: 0 20px;
+}
+
+@media (max-width: 600px) {
+  .hook { font-size: 33px; }     /* 3 × 11px */
+}

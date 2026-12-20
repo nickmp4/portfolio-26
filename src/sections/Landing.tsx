@@ -1,1 +1,19 @@
-export default function Landing() {return null;}
+import Desktop from "../components/Desktop/Desktop";
+import landingBg from "../assets/landing.png";
+import styles from "./Landing.module.css";
+
+export default function Landing() {
+    return (
+        <Desktop id="home" image={landingBg} labelledBy="landing-title" fullHeight>
+            <h1 id="landing-title" className={styles.hook}>Hi, I'm Nick.mp4</h1>
+            <p className={styles.tagline}>
+                something witty here
+            </p>
+            <div className={styles.actions}>
+                <a href="#projects" className={`button-link $styles.cta`}>View Projects</a>
+                <a href="/resume.pdf" className={`button-link $styles.cta`} target="_blank" 
+                rel="noopener noreferrer">Resume</a>
+            </div>
+        </Desktop>
+    );
+}
