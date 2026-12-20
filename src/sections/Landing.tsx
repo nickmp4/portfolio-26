@@ -12,7 +12,7 @@ export default function Landing() {
                 </p>
                 <div className={styles.actions}>
                     <a href="#projects" className={`button-link ${styles.cta}`}>View Projects</a>
-                    <a href="/resume.pdf" className={`button-link ${styles.cta}`} target="_blank" 
+                    <a href="../public/Resume.pdf" className={`button-link ${styles.cta}`} target="_blank" 
                     rel="noopener noreferrer">Resume</a>
                 </div>
             </div>
