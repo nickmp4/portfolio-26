@@ -1,0 +1,25 @@
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;            
+  flex: 0 0 100%;          
+  min-width: 0;
+}
+
+.item > * {
+  flex: 1;                 
+}
+
+@media (min-width: 1000px) {
+  .item {
+    flex-basis: calc(50% - 0.5rem);
+  }
+}
