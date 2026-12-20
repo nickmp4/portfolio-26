@@ -1,0 +1,49 @@
+.taskbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  height: var(--taskbar-height);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+  background: var(--surface);
+  box-shadow: inset 0 1px var(--bevel-light), inset 0 2px var(--bevel-highlight);
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 11px;
+}
+
+.start {
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;      
+}
+
+.task {
+  min-width: 90px;
+  justify-content: flex-start;
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  box-shadow: inset -1px -1px var(--bevel-highlight), inset 1px 1px var(--bevel-shadow);
+}
+
+@media (max-width: 600px) {
+  .tray { display: none; }
+  .task { min-width: auto; }
+}
