@@ -5,16 +5,19 @@ interface WindowProperties {
     id: string;
     title: string;
     children: ReactNode;
+    headingLevel?: "h2" | "h3";
+    className?: string;
 }
 
-export default function Window({id, title, children}: WindowProperties) {
+export default function Window({id, title, children, headingLevel = "h2", className = ""}: WindowProperties) {
+    const Heading = headingLevel;
     const headingId = `${id}-title`;
     return (
-        <section id={id} className={`window ${styles.window}`} aria-labelledby={headingId}>
+        <section id={id} className={`window ${styles.window} ${className}`} aria-labelledby={headingId}>
       <div className="title-bar">
-        <h2 id={headingId} className={`title-bar-text ${styles.title}`}>
+        <Heading id={headingId} className={`title-bar-text ${styles.title}`}>
             {title}
-            </h2>
+            </Heading>
         <div className="title-bar-controls">
           <button aria-label="Minimize" />
           <button aria-label="Maximize" />

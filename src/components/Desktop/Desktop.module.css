@@ -1,0 +1,29 @@
+.desktop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem;
+  background-size: cover;
+  background-position: center;
+  image-rendering: pixelated;   
+  color: #fff;
+}
+
+.desktop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgb(0 0 0 / 0.15), rgb(0 0 0 / 0.55));
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+}
+
+.fullHeight {
+  min-height: calc(100svh - var(--taskbar-height));
+}

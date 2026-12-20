@@ -3,8 +3,10 @@ html {
 }
 
 body {
+  margin: 0;
   background: var(--desktop);
   color: var(--text);
+  padding-bottom: var(--taskbar-height);
 }
 
 a { color: var(--link); }
@@ -16,6 +18,15 @@ a { color: var(--link); }
     inset 1px 1px var(--bevel-light),
     inset -2px -2px var(--bevel-shadow),
     inset 2px 2px var(--bevel-highlight);
+}
+
+.window-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
 }
 
 .title-bar {
@@ -33,16 +44,44 @@ button {
     inset -2px -2px var(--bevel-shadow),
     inset 2px 2px var(--bevel-light);
 }
-button:not(:disabled):active {
+
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 75px;
+  min-height: 28px;
+  padding: 0 12px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 11px;
+  -webkit-font-smoothing: none;
+  box-shadow:
+    inset -1px -1px var(--bevel-dark),
+    inset 1px 1px var(--bevel-highlight),
+    inset -2px -2px var(--bevel-shadow),
+    inset 2px 2px var(--bevel-light);
+}
+.button-link:active {
   box-shadow:
     inset -1px -1px var(--bevel-highlight),
     inset 1px 1px var(--bevel-dark),
     inset -2px -2px var(--bevel-light),
     inset 2px 2px var(--bevel-shadow);
 }
+.button-link:focus-visible {
+  outline: 1px dotted var(--text);
+  outline-offset: -4px;
+}
 
-main {
-  padding: 2rem 1rem 4rem; 
+button:not(:disabled):active {
+  box-shadow:
+    inset -1px -1px var(--bevel-highlight),
+    inset 1px 1px var(--bevel-dark),
+    inset -2px -2px var(--bevel-light),
+    inset 2px 2px var(--bevel-shadow);
 }
 
 @media (prefers-reduced-motion: reduce) {
