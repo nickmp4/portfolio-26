@@ -1,4 +1,5 @@
 import type { Experience } from "../..";
+import TechChip from "../TechChip/TechChip";
 import styles from "./ExperienceEntry.module.css";
 
 export default function ExperienceEntry({ role, company, start, end, highlights, tech }: Experience) {
@@ -16,13 +17,7 @@ export default function ExperienceEntry({ role, company, start, end, highlights,
         ))}
       </ul>
 
-      {tech && tech.length > 0 && (
-        <ul className={styles.tech} aria-label="Technologies used">
-          {tech.map((t) => (
-            <li key={t} className={styles.chip}>{t}</li>
-          ))}
-        </ul>
-      )}
+      <TechChip tech={tech}/>
     </article>
   );
 }
