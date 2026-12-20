@@ -67,8 +67,8 @@
   .hero { margin-bottom: 15vh; }
   .hook { font-size: 44px; }      
   .tagline { font-size: 18px; }
-  .cta { font-size: 22px; min-height: 56px; min-width: 0; width: 100%; padding: 0 20px; }
-  .actions { flex-direction: column; width: 100%; max-width: 320px; gap: 1rem; }
+  .cta { font-size: 22px; min-height: 56px; min-width: 0; padding: 0 20px; }
+  .actions { flex-direction: column; max-width: 320px; gap: 1rem; }
 }
 
 @media (max-height: 700px) {

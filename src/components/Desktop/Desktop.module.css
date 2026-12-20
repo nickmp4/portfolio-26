@@ -5,8 +5,11 @@
   justify-content: center;
   padding: 4rem 1.5rem;
   background-size: cover;
+  background-repeat: no-repeat;
+  min-width: 100vw;
   background-position: center;
   image-rendering: pixelated;   
+  
   color: #fff;
 }
 
