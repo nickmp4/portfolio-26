@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import styles from "./Taskbar.module.css";
 
 const links = [
-  { href: "#about", label: "About" },
+//   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },

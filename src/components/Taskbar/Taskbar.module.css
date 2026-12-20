@@ -5,7 +5,8 @@
   bottom: 0;
   z-index: 100;
   height: var(--taskbar-height);
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;  
   align-items: center;
   gap: 4px;
   padding: 0 4px;
@@ -16,26 +17,24 @@
 }
 
 .start {
+  justify-self: start;
   font-weight: bold;
 }
 
 .links {
   display: flex;
   gap: 4px;
-  flex: 1;
-  min-width: 0;
   margin: 0;
   padding: 0;
   list-style: none;
-  overflow-x: auto;      
 }
 
 .task {
   min-width: 90px;
-  justify-content: flex-start;
 }
 
 .tray {
+  justify-self: end;
   display: flex;
   align-items: center;
   height: 28px;
@@ -44,6 +43,8 @@
 }
 
 @media (max-width: 600px) {
+  .taskbar { grid-template-columns: auto minmax(0, 1fr); }
   .tray { display: none; }
+  .links { overflow-x: auto; }
   .task { min-width: auto; }
 }
