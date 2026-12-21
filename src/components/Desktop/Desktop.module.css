@@ -37,5 +37,5 @@
 }
 
 .fullHeight {
-  min-height: calc(100svh - var(--taskbar-height));
+  min-height: calc(100svh - 40vh);
 }

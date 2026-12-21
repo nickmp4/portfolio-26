@@ -6,7 +6,7 @@ export const skills: Skills[] = [
         skills: ["C#", "TypeScript", "SQL", "JavaScript", "Python", "HTML/CSS"],
     },
     {
-        category: "Frameworks/Libraries",
+        category: "Frameworks / Libraries",
         skills: ["React", "ASP.NET Core", "Node.js", "Express"],
     },
     {
