@@ -10,7 +10,11 @@ export const skills: Skills[] = [
         skills: ["React", "ASP.NET Core", "Node.js", "Express"],
     },
     {
-        category: "Developer Tools / Cloud",
-        skills: ["Git/GitHub", "Docker", "Visual Studio/VS Code", "Jira", "Azure", "pgAdmin 4"],
+        category: "Cloud",
+        skills: ["GitHub", "Azure", "Vercel", "Render"],
     },
+    {
+        category: "Developer Tools",
+        skills: ["Git", "Docker", "Visual Studio/VS Code", "Codex", "Jira", "pgAdmin 4", "Postman"],
+    },  
 ];

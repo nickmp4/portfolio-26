@@ -15,7 +15,7 @@ export const projects: Project[] = [
   {
     title: "Texas A&M Album of The Week Overhaul",
     description: "Overhauled a significant chunk of the frontend to optimize for a wide variety of devices used by students",
-    tech: ["React", "JavaScript", "HTML"],
+    tech: ["React", "JavaScript", "REST APIs", "HTML"],
     image: aotw_image,
     liveURL: "https://tamuaotw.com/",
   },

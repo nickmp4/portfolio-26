@@ -29,6 +29,6 @@ export const experience: Experience[] = [
         highlights: ["Delivered full-stack web services used by 150+ active members, powering a weekly book club for music", 
            "Built album nomination, rating, and review features in React with a PostgreSQL backend, enabling members to submit and view feedback, which increased user engagement",
             "Collaborated with cross-functional developers to maintain and enhance voting systems, improving system reliability by 50%, and reducing mobile voting load times by up to 80% on lower-end devices"],
-        tech: ["React", "PostgreSQL", "Express", "Node.js", "Docker"],
+        tech: ["React", "PostgreSQL", "Express", "Node.js", "Docker", "pgAdmin4", "Postman"],
     },
 ];
