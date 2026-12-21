@@ -1,0 +1,11 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  background: var(--surface);
+  box-shadow:
+    inset -1px -1px var(--bevel-highlight),
+    inset 1px 1px var(--bevel-shadow),
+    inset -2px -2px var(--bevel-light),
+    inset 2px 2px var(--bevel-dark);
+}
