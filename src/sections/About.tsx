@@ -1,6 +1,6 @@
 import Window from "../components/Window/Window";
 import profileImg from "../assets/nick-head-crop.webp";
-import { socials } from "./About";
+// import { socials } from "./About";
 import styles from "./About.module.css";
 
 export default function About() {
@@ -12,7 +12,7 @@ export default function About() {
             <img src={profileImg} alt="Photo of Nick" className={styles.photo} />
           </div>
           <p className={styles.name}>Nickmp4 - Software + Web Dev</p>
-          <div className={styles.links}>
+          {/* <div className={styles.links}>
             {socials.map((link) => (
               <a
                 key={link.label}
@@ -23,7 +23,7 @@ export default function About() {
                 {link.label}
               </a>
             ))}
-          </div>
+          </div> */}
         </div>
       </Window>
 
