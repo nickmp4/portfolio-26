@@ -15,4 +15,7 @@
   --link: #0000ff;
 
   --taskbar-height: 60px;
+
+  --grid-line: color-mix(in srgb, var(--desktop), black 30%);
+  --grid-size: 36px;
 }

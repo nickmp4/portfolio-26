@@ -4,9 +4,13 @@ html {
 
 body {
   margin: 0;
-  background: var(--desktop);
   color: var(--text);
   padding-bottom: var(--taskbar-height);
+  background-color: var(--desktop);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),        
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
 }
 
 a { color: var(--link); }
