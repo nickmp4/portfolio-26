@@ -1,0 +1,80 @@
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;              
+  scroll-margin-top: 1rem;
+}
+
+.pane {
+    box-sizing: border-box;
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+@media (min-width: 1000px) {
+  .pane {
+    flex-basis: calc(50% - 1rem);   
+  }
+}
+
+.heading {
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 44px;               
+  -webkit-font-smoothing: none;
+  text-align: center;
+  margin: 0 0 1.5rem;
+  text-shadow: 3px 3px 0 #000;
+}
+
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.frame {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 1 / 1;
+  padding: 2px;
+  margin-bottom: 1rem;
+  box-shadow:
+    inset -1px -1px var(--bevel-highlight),
+    inset 1px 1px var(--bevel-shadow),
+    inset -2px -2px var(--bevel-light),
+    inset 2px 2px var(--bevel-dark);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 33px;              
+  -webkit-font-smoothing: none;
+  margin: 0;
+}
+
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.link {
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 22px;
+}
+
+@media (max-width: 600px) {
+  .heading { font-size: 33px; }
+  .link {font-size: 11px;}
+}

@@ -20,3 +20,9 @@ export interface Skills {
     category: string;
     skills: string[];
 }
+
+export interface Social {
+    label: string;
+    href: string;
+    external?: boolean;
+}
