@@ -4,7 +4,7 @@ import styles from "./Landing.module.css";
 
 export default function Landing() {
     return (
-        <Desktop id="home" image={landingBg} labelledBy="landing-title" fullHeight>
+        <Desktop id="home" image={landingBg} labelledBy="landing-title" fullHeight priority>
             <div className={styles.landing}>
                 <h1 id="landing-title" className={styles.hook}>Hi, I'm Nick.mp4</h1>
                 <p className={styles.tagline}>
