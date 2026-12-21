@@ -46,10 +46,11 @@
   box-shadow: inset -1px -1px var(--bevel-highlight), inset 1px 1px var(--bevel-shadow);
 }
 
-@media (max-width: 600px) {
+
+@media (max-width: 900px) {
   .taskbar { grid-template-columns: auto minmax(0, 1fr); font-size: 11px; }
-  .tray { display: none; }
   .links { overflow-x: auto; }
+  .tray { display: none; }
   .task { min-width: auto; font-size: 11px; }
   .start { font-size: 11px;}
 }

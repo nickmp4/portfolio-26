@@ -3,7 +3,7 @@ import Window from "../components/Window/Window";
 import aboutBg from "../assets/about-bg.png";
 import styles from "./Contact.module.css";
 
-export default function About() {
+export default function Contact() {
   return (
     <Desktop id="contact" image={aboutBg} labelledBy="contact-heading">
       <div className={styles.contact}>
