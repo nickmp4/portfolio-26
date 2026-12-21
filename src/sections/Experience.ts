@@ -18,8 +18,13 @@ export const experience: Experience[] = [
         role: "Undergraduate LLM Researcher",
         start: "Aug. 2026",
         end: "Present",
-        highlights: ["in progess! doing research!", 
+        highlights: ["Worked alongside university faculty and other students to deliver research regarding LLM implementation to aid with ABET accreditation and student feedback",
+            "Submitted two research papers (one as first author, another as second), to the ASEE Gulf Southwest conference to present in March",
+            "Led research on how faculty percieve the implementation of LLM technology for mapping ABET assessment mappings to course assessments, discovering they had an overall positive perception",
+            "Collaborated with another student on research focused on using LLM tools to show university administration how aligned a program is with ABET standards",
+            "Both publications will be listed here after they are presented in March" 
            ],
+        tech: ["Microsoft Word", "Google Forms"],
     },
     {
         company: "Texas A&M Album of The Week",
