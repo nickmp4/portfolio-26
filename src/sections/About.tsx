@@ -11,7 +11,8 @@ export default function About() {
           <div className={styles.frame}>
             <img src={profileImg} alt="Photo of Nick" className={styles.photo} />
           </div>
-          <p className={styles.name}>Nickmp4 - Software + Web Dev</p>
+          <p className={styles.name}>Nick Sheninger (he/they)</p>
+          <p className={styles.name}>Software + Web Dev</p>
           {/* <div className={styles.links}>
             {socials.map((link) => (
               <a
