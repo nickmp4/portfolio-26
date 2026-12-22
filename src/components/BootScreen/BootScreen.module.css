@@ -1,0 +1,85 @@
+.boot {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;            
+  background: #000;
+  color: #c0c0c0;
+  cursor: progress;
+}
+
+.post {
+  height: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "VT323", "Courier New", monospace;
+}
+
+.lines {
+  margin: 0;
+  background: transparent;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: clamp(18px, 2.5vw, 26px);
+  line-height: 1.3;
+  white-space: pre-wrap;
+}
+
+.cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.hint {
+  margin: 0;
+  font-size: 20px;
+  color: #808080;
+}
+
+.splash {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: linear-gradient(to bottom, #344936 0%, #000 100%);
+  color: #fff;
+}
+
+.logo {
+  margin: 0;
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 66px;           
+  -webkit-font-smoothing: none;
+  text-shadow: 4px 4px 0 #000;
+}
+
+.sub {
+  margin: 0;
+  font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  font-size: 22px;
+  -webkit-font-smoothing: none;
+}
+
+.bar {
+  width: min(320px, 80vw);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .logo { font-size: 44px; }
+}
