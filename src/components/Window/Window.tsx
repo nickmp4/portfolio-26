@@ -20,8 +20,8 @@ export default function Window({id, title, children, headingLevel = "h2", classN
             </Heading>
         <div className="title-bar-controls">
           <button aria-label="Minimize" />
-          <button aria-label="Maximize" />
-          <button aria-label="Close" />
+          {/* <button aria-label="Maximize" />
+          <button aria-label="Close" /> */}
         </div>
       </div>
       <div className={`window-body ${styles.body}`}>{children}</div>

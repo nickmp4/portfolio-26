@@ -91,3 +91,10 @@ button:not(:disabled):active {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.title-bar-controls button[aria-label="Minimize"] {
+  min-width: 32px;
+  min-height: 28px;
+  background-size: 12px 4px;                 
+  background-position: bottom 6px left 8px;  
+}
