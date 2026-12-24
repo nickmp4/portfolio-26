@@ -98,3 +98,10 @@ button:not(:disabled):active {
   background-size: 12px 4px;                 
   background-position: bottom 6px left 8px;  
 }
+
+/* .title-bar-controls button[aria-label="Restore"] {
+  min-width: 32px;
+  min-height: 28px;
+  background-size: calc(8px * var(--tb-scale)) calc(9px * var(--tb-scale));
+  background-position: top calc(2px * var(--tb-scale)) left calc(3px * var(--tb-scale));
+} */

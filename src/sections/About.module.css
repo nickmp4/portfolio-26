@@ -86,3 +86,7 @@
   .heading { font-size: 33px; }
   .link {font-size: 11px;}
 }
+
+.pane[data-minimized] {
+  align-self: start;
+}

@@ -28,3 +28,8 @@
   margin: 0 0 0.5rem;
   -webkit-font-smoothing: none;
 }
+
+.body[hidden] {
+  display: none;
+}
+
